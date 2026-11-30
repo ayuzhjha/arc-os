@@ -1,5 +1,5 @@
 
-# 🧠 Arcodius OS – An AI-Native Operating System
+# 🧠 Arcodius OS – An AI-Native Operating System [Abandoned]
 ![Arcodius OS - Futuristic AI-Powered Operating System](./public/ARC.jpg)
 
 ---
